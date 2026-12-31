@@ -6,6 +6,10 @@ starter resume and the role/skills reference.
 - [Resume creation SOP](./RESUME-SOP.md) - source-of-truth details, version plan,
   local creation workflow, privacy guidance, and final quality checks.
 - [SKILLS.MD](./SKILLS.MD) - role-specific responsibility and technology reference.
+- [GCP role skills](./GCP-ROLE-SKILLS.md) - GCP skills, tools, responsibility
+  themes, and ATS keywords by target role.
+- [AWS and Azure role skills](./AWS-AZURE-ROLE-SKILLS.md) - separate AWS/Azure
+  service mappings and role keywords.
 - `sandesh-devops-SRE-V1.pdf` - original resume; keep unchanged as the baseline.
 
 Completed versions:
@@ -43,6 +47,10 @@ Replace bracketed values before sending a prompt. Use the role mapping below:
 | `DEVSECOPS` | DevSecOps Engineer |
 | `DEVOPS-AUTOMATION` | DevOps Automation Engineer |
 | `PRODUCTION-SRE` | Production/SRE Engineer |
+
+For expanded skill, tool, technology, responsibility-theme, and ATS keyword
+lists, use [GCP-ROLE-SKILLS.md](./GCP-ROLE-SKILLS.md) for GCP or
+[AWS-AZURE-ROLE-SKILLS.md](./AWS-AZURE-ROLE-SKILLS.md) for AWS/Azure.
 
 ### 1. Create a resume version
 
