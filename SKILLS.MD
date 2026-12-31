@@ -397,3 +397,55 @@ Recommended broad target title:
 Senior DevOps Engineer | GCP Cloud Engineer | SRE | DevSecOps | Platform Engineering
 My recommendation: Use the Senior DevOps Engineer profile as your main resume foundation, then incorporate the most relevant GCP, SRE, DevSecOps and Platform Engineering responsibilities based on each job description. This gives you strong ATS keyword coverage while keeping your resume focused and credible.
 
+11. GCP and third-party technology/tool mapping
+
+Use the technologies below as a reference bank for GCP-focused resumes and interview preparation. Include a technology on a resume only when it reflects the candidate's actual experience and can be explained in an interview. Azure DevOps is listed only as a third-party CI/CD tool; this section does not imply Azure cloud experience. Exclude AWS- and Azure-specific cloud services from the GCP resume.
+
+| Domain | GCP technologies and third-party tools |
+| --- | --- |
+| GCP cloud and compute | Google Cloud Platform (GCP), Compute Engine (GCE), Google Kubernetes Engine (GKE), Cloud Run, Cloud Functions |
+| GCP networking | VPC, subnets, firewall rules, routes, Cloud NAT, Cloud Router, Cloud DNS, Cloud VPN, VPC peering, load balancing |
+| GCP storage and data | Cloud Storage (GCS), Cloud SQL, Filestore, Persistent Disk, PostgreSQL, SQL Server |
+| Kubernetes | GKE, Pods, Services, Deployments, StatefulSets, kubectl |
+| Containerization | Docker, BuildKit, Google Artifact Registry |
+| Deployment and GitOps | Helm, Kustomize, Argo CD, Argo Rollouts |
+| Infrastructure as Code and configuration | Terraform, Ansible |
+| CI/CD | GitHub Actions, Jenkins/Jenkinsfile, GitLab CI/CD, Azure DevOps, Cloud Build, Cloud Deploy |
+| Security scanning | Trivy, SonarQube, Gitleaks |
+| Kubernetes policy | Kyverno, OPA Gatekeeper |
+| Monitoring and metrics | Cloud Monitoring, Prometheus, Grafana |
+| Logging and tracing | Cloud Logging, ELK Stack, Splunk, OpenTelemetry, Cloud Trace |
+| GCP security | IAM, Secret Manager, Security Command Center (SCC), Cloud KMS, Cloud Audit Logs |
+| Proxy and service mesh | NGINX, Istio |
+| Scripting and automation | Python, Bash, PowerShell, Go, gcloud CLI |
+| IT service management | ServiceNow, Jira |
+| Documentation | Confluence |
+
+12. GCP and third-party concepts interviewers may compare
+
+Prepare to explain the purpose, trade-offs and operational use of these concepts. These are interview study prompts, not resume bullets by themselves.
+
+| Comparison | Key distinction to explain |
+| --- | --- |
+| Docker vs. Kubernetes | Container creation and runtime versus container orchestration |
+| GKE vs. self-managed Kubernetes | Managed control-plane operations versus responsibility for operating the control plane |
+| Helm vs. Argo CD | Kubernetes package/configuration management versus GitOps reconciliation |
+| Terraform vs. Ansible | Declarative infrastructure provisioning versus configuration and task automation |
+| Prometheus vs. ELK/Splunk | Metrics and alerting versus log collection and analysis |
+| OIDC vs. RBAC | Authentication and identity claims versus authorization and permissions |
+| Cloud Monitoring vs. application performance monitoring | Infrastructure/service telemetry versus application-level performance insights |
+| Cloud Run vs. GKE | Managed serverless containers versus managed Kubernetes workloads |
+| Cloud Storage vs. Filestore | Object storage versus managed file storage |
+| CI vs. CD | Building and validating changes versus delivering or deploying them |
+| Rolling vs. progressive deployment | Replacing instances incrementally versus controlled exposure, such as a canary rollout |
+| High availability vs. disaster recovery | Limiting service interruption versus restoring service after a major failure |
+| SLI vs. SLO | A measured service indicator versus its engineering target |
+| SLO vs. SLA | An internal reliability objective versus an external service commitment |
+| Authentication vs. encryption | Verifying identity versus protecting data confidentiality |
+
+13. GCP hands-on practice project
+
+Suggested practice project: provision a GCP VPC and subnets, GKE, Cloud SQL, Cloud Storage, Cloud Load Balancing and IAM with Terraform. Practice explaining the architecture, configuration, deployment flow, troubleshooting and recovery decisions.
+
+This is a practice idea, not evidence of completed work. Add it to a resume as a project only after building and validating it, and describe the actual scope and results without implying production experience if it was a lab.
+
